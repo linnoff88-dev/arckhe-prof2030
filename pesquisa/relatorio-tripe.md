@@ -14,13 +14,13 @@
 - Comunidade VIP (R$35/mês): https://ARCKHÉ.vip
 
 ### Produtos no ecossistema ARCKHÉ AI
-- FEC — Engenharia de Contexto: https://linnoff88-dev.github.io/arckhe-/
-- Multiagentes (4 trilhas, 32 módulos): https://linnoff88-dev.github.io/arckhe-/
-- AgenteJAX: https://linnoff88-dev.github.io/arckhe-/
-- Vibe Coding (4 trilhas, 31 módulos): https://linnoff88-dev.github.io/arckhe-vibecode
-- Automaçêo 2026: https://linnoff88-dev.github.io/arckhe-AUTOMACAO2026
-- Power Design — 20 Princípios: https://linnoff88-dev.github.io/arckhe-/
-- Mentes Brilhantes: https://linnoff88-dev.github.io/arckhe-/
+- FEC — Engenharia de Contexto: https://linnoff88-dev.github.io/arckhe-prof2030/arckhe-/
+- Multiagentes (4 trilhas, 32 módulos): https://linnoff88-dev.github.io/arckhe-prof2030/arckhe-/
+- AgenteJAX: https://linnoff88-dev.github.io/arckhe-prof2030/arckhe-/
+- Vibe Coding (4 trilhas, 31 módulos): https://linnoff88-dev.github.io/arckhe-prof2030/arckhe-vibecode
+- Automaçêo 2026: https://linnoff88-dev.github.io/arckhe-prof2030/arckhe-AUTOMACAO2026
+- Power Design — 20 Princípios: https://linnoff88-dev.github.io/arckhe-prof2030/arckhe-/
+- Mentes Brilhantes: https://linnoff88-dev.github.io/arckhe-prof2030/arckhe-/
 
 ### Vídeos de referência
 - Hackathon 24h IA: https://www.youtube.com/watch?v=jG_YP8vnc8o

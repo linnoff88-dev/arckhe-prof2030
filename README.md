@@ -1,60 +1,49 @@
-ï»¿# PROF 2030 ê¢â¬â O Profissional do Futuro
+[![arckhe-prof2030 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prof2030/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# PROF 2030 — O Profissional do Futuro
 
+Curso oficial de **Nei Maldaner** sobre o profissional do futuro, baseado no **tripé**:
 
-Curso oficial de **Nei Maldaner** sobre o profissional do futuro, baseado no **tripêÂ©**:
+1. 🤖 **Comunicar com a Máquina** — AI literacy, prompt e context engineering
+2. 🚀 **Empreender pela Automação** — alavancagem com IA, n8n, solopreneur
+3. 🌱 **Liderar com Humanidade** — caráter, empatia, antecipação, formação de pessoas
 
-1. ê°Å¸Â¤â **Comunicar com a MêÂ¡quina** ê¢â¬â AI literacy, prompt e context engineering
-2. ê°Å¸Å¡â¬ **Empreender pela AutomaêÂ§êÂ£o** ê¢â¬â alavancagem com IA, n8n, solopreneur
-3. ê°Å¸ÅÂ± **Liderar com Humanidade** ê¢â¬â carêÂ¡ter, empatia, antecipaêÂ§êÂ£o, formaêÂ§êÂ£o de pessoas
+Visão de Nei reforçada por Jensen Huang (Lex Fridman Podcast #494) e autoridades como Andrej Karpathy, Naval Ravikant, Sam Altman, Pieter Levels e Daniel Goleman.
 
-VisêÂ£o de Nei reforêÂ§ada por Jensen Huang (Lex Fridman Podcast #494) e autoridades como Andrej Karpathy, Naval Ravikant, Sam Altman, Pieter Levels e Daniel Goleman.
+## 🌐 Acesso
 
-## ê°Å¸ÅÂ Acesso
-
-PêÂ¡gina inicial: [index.html](./index.html)
+Página inicial: [index.html](./index.html)
 
 Trilhas:
-- [Trilha 1 ê¢â¬â Comunicar com a MêÂ¡quina](./curso/trilha1/index.html)
-- [Trilha 2 ê¢â¬â Empreender pela AutomaêÂ§êÂ£o](./curso/trilha2/index.html)
-- [Trilha 3 ê¢â¬â Liderar com Humanidade](./curso/trilha3/index.html)
+- [Trilha 1 — Comunicar com a Máquina](./curso/trilha1/index.html)
+- [Trilha 2 — Empreender pela Automação](./curso/trilha2/index.html)
+- [Trilha 3 — Liderar com Humanidade](./curso/trilha3/index.html)
 
-## ê°Å¸âÂ Estrutura
+## 📐 Estrutura
 
 - 3 trilhas
-- 6 mêÂ³dulos por trilha (18 mêÂ³dulos totais)
-- 6 têÂ³picos por mêÂ³dulo (108 têÂ³picos totais)
-- Cada têÂ³pico com 3 seêÂ§êÂµes: O que êÂ© / Por que aprender / Conceitos-chave
-- 1 projeto final por trilha (agente pessoal, automaêÂ§êÂ£o vendêÂ¡vel, manifesto)
+- 6 módulos por trilha (18 módulos totais)
+- 6 tópicos por módulo (108 tópicos totais)
+- Cada tópico com 3 seções: O que é / Por que aprender / Conceitos-chave
+- 1 projeto final por trilha (agente pessoal, automação vendável, manifesto)
 
-## ê°Å¸âÅ¡ Formato
+## 📚 Formato
 
-Curso HTML estêÂ¡tico no padrêÂ£o **ARCKHÉ AI** ê¢â¬â funciona offline, sem build, dark/light mode, mobile-first.
+Curso HTML estático no padrão **ARCKHÉ AI** — funciona offline, sem build, dark/light mode, mobile-first.
 
-## ê°Å¸ââ Ecossistema
+## 🔗 Ecossistema
 
-- Portal: [ARCKHÉ AI](https://ARCKHÉ AI)
-- Comunidade VIP: [ARCKHÉ.VIP](https://ARCKHÉ.vip)
+- Portal: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-prof2030)
+- Comunidade VIP: [ARCKHÉ AI.VIP](https://arckhe.vip)
 
 ---
 
-PROF 2030 êÂ· 2026 êÂ· Parte do ecossistema ARCKHÉ
+PROF 2030 · 2026 · Parte do ecossistema ARCKHÉ AI
 
-<!-- ARCKHÉ-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/89-prof2030-o-profissional-do-futuro/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-prof2030/cursos/89-prof2030-o-profissional-do-futuro/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-prof2030/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-prof2030/cursos/)
+<!-- /arckhe-backlink:v1 -->

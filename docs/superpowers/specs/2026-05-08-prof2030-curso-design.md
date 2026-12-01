@@ -4,8 +4,8 @@
 **Autor:** Nei Maldaner (visêo e tripé)
 **Formato:** Curso HTML ARCKHÉ AI
 **Status:** Design aprovado por Nei em 2026-05-08
-**Repo:** https://github.com/linnoff88-dev/prof2030
-**Site:** https://linnoff88-dev.github.io/arckhe-/
+**Repo:** https://github.com/linnoff88-dev/arckhe-prof2030
+**Site:** https://linnoff88-dev.github.io/arckhe-prof2030/arckhe-/
 
 ## 1. Premissa
 
