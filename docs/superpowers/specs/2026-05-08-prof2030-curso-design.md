@@ -57,7 +57,7 @@ Arco emocional comum: **Despertar → Fundamento → Prática → Aplicaçêo �
 ## 5. Estrutura de arquivos
 
 ```
-prof2030/
+arckhe-prof2030/
 ├── index.html                       # Landing
 ├── README.md
 ├── docs/superpowers/specs/          # Esta spec
