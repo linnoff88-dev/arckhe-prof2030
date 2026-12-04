@@ -43,7 +43,7 @@ PROF 2030 · 2026 · Parte do ecossistema ARCKHÉ AI
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-prof2030/cursos/89-prof2030-o-profissional-do-futuro/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-prof2030/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-prof2030/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-prof2030/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-prof2030/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-prof2030/)
 <!-- /arckhe-backlink:v1 -->
