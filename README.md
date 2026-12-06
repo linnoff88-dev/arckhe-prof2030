@@ -33,7 +33,7 @@ Curso HTML estático no padrão **ARCKHÉ AI** — funciona offline, sem build, 
 
 ## 🔗 Ecossistema
 
-- Portal: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-prof2030)
+- Portal: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-prof2030/)
 - Comunidade VIP: [ARCKHÉ AI.VIP](https://arckhe.vip)
 
 ---
